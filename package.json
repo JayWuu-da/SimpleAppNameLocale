@@ -1,0 +1,16 @@
+﻿{
+  "name": "com.simpleapplocale",
+  "displayName": "SimpleAppNameLocale",
+  "version": "1.1.0",
+  "unity": "2021.3",
+  "description": "Requires com.unity.localization. Auto-wires Android/iOS home-screen app display names per locale.",
+  "license": "MIT",
+  "author": {
+    "name": "jay-wu",
+    "email": "yangjiuk09@gmail.com",
+    "url": "https://github.com/JayWuu-da/SimpleAppNameLocale"
+  },
+  "dependencies": {
+    "com.unity.localization": "1.5.12"
+  }
+}
